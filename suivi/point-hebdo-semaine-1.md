@@ -10,8 +10,8 @@ Semaine n° 1
 - [x] Création du point hebdo
 
 ## Backlog
-- [] Nettoyer la base de donnée
-- [] Extraire les données pertinentes 
-- [] 2 à 3 pages de résumés de références bibliographiques qui doivent faire le tour du sujet et qui perlettent de soulever des questions ou de jauger les a priori sur le domaine traité
-- [] 1 à 2 pages sur la sélection de variables associées à la réflexion et leur analyse monovariée
-- [] Premier livrable (à déposer le 5 Janvier) 
+- [ ] Nettoyer la base de donnée
+- [ ] Extraire les données pertinentes 
+- [ ] 2 à 3 pages de résumés de références bibliographiques qui doivent faire le tour du sujet et qui perlettent de soulever des questions ou de jauger les a priori sur le domaine traité
+- [ ] 1 à 2 pages sur la sélection de variables associées à la réflexion et leur analyse monovariée
+- [ ] Premier livrable (à déposer le 5 Janvier) 
