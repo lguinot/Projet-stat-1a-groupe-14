@@ -1,8 +1,3 @@
----
-title: "point-hebdo-semaine-1"
-output: html_document
----
-
 #Point hebdo -  Projet stat
 
 Date : Mercredi 16 Décembre 2026
