@@ -1,4 +1,4 @@
-#Point hebdo -  Projet stat
+# Point hebdo -  Projet stat
 
 Date : Mercredi 16 Décembre 2026
 Semaine n° 1
