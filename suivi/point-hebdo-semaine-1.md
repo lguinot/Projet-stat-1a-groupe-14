@@ -8,7 +8,7 @@ Semaine n° 1
 ### Louen 
 - [x] Création du fichier README
 - [x] Création du point hebdo
-- [ ] Créer une sous base que sur les données de la France
+- [x] Créer une sous base que sur les données de la France
 
 ### Tous 
 - [ ] Extraire les données pertinentes 
