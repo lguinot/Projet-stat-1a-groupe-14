@@ -7,7 +7,7 @@ Semaine n° 1
 
 - [x] Création du fichier README
 - [x] Création du point hebdo
-- [x] Créer une sous base que sur les données de la France
+- [x] Création d'une sous base que sur les données de la France : PISA_FR
 
 ## Backlog
 - [ ] Extraire les données pertinentes 
