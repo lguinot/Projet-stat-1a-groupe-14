@@ -10,3 +10,8 @@ donnees <- s3read_using(
   bucket = bucket_name,
   opts = list("region" = "")
 )
+
+#Création table des données françaises
+library(dplyr)
+
+PISA_FR <- donnees %>% filter(CNT == "FRA")
