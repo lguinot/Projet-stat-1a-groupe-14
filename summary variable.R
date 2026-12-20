@@ -148,7 +148,7 @@ summary(PISA_FR$ST266Q01JA)
 #Min. 1st Qu.  Median    Mean 3rd Qu.    Max.     NAs 
 #1.000   2.000   2.000   1.942   2.000   2.000     388
 
-#------------During a typical school week, on how many days do work for pay before going to school?
+#------------During a typical school week, on how many days do you work for pay before going to school?
 # 1 = 0 day, 2 = 1 day, 3 = 2 days, 4 = 3 days, 5 = 4 days, 6 = >5days 
 
 summary(PISA_FR$ST294Q04JA)
@@ -197,7 +197,164 @@ summary(PISA_FR$ST297Q09JA)
 ##################################
 
 
+#Participation in creative activities outside of school
+##################################
+#1 = Never or almost never (Jamais ou presque jamais)
+#2 = About once or twice a year (Une ou deux fois par an)
+#3 = About once or twice a month (Une ou deux fois par mois)
+#4 = About once or twice a week (Une ou deux fois par semaine)
+#5 = Every day or almost every day (Chaque jour ou presque)
+#6 = Not available (Non disponible)
+
+#Art classes/activities (e.g. painting, drawing)
+
+summary(PISA_FR$ST338Q01JA)
 
 
+#Creative writing classes/activities
+
+summary(PISA_FR$ST338Q02JA)
+
+
+#Music classes/activities (e.g. chorus, band)
+
+summary(PISA_FR$ST338Q03JA)
+
+
+#Debate club
+
+summary(PISA_FR$ST338Q04JA)
+
+
+#Dramatics, theatre classes/activities
+
+summary(PISA_FR$ST338Q05JA)
+
+
+#Publications (e.g. newspaper, yearbooks, literary magazine)
+
+summary(PISA_FR$ST338Q06JA)
+
+
+#Science club
+
+summary(PISA_FR$ST338Q07JA)
+
+##################################
+
+#Family support
+########################################
+#1 = Never or almost never (Jamais ou presque jamais)
+#2 = About once or twice a year (Une ou deux fois par an)
+#3 = About once or twice a month (Une ou deux fois par mois)
+#4 = About once or twice a week (Une ou deux fois par semaine)
+#5 = Every day or almost every day (Chaque jour ou presque chaque jour)
+
+#Encourage you to get good marks
+#Vous encourager à obtenir de bonnes notes
+
+summary(PISA_FR$ST300Q07JA)
+
+
+#Take an interest in what you are learning at school
+#S'intéresser à ce que vous apprenez à l'école
+
+summary(PISA_FR$ST300Q08JA)
+
+
+#Talk to you about your future education
+#Parler avec vous de votre avenir scolaire et de vos études futures
+
+summary(PISA_FR$ST300Q09JA)
+
+########################################
+
+#---I feel pressure from my family to follow a specific path after the final year of compulsory education.
+# 1 = Strongly disagree, 2 = Disagree, 3 = Agree, 4 = Strongly agree
+
+summary(PISA_FR$ST324Q05JA)
+#Min. 1st Qu.  Median    Mean 3rd Qu.    Max.     NAs 
+#1.000   1.000   2.000   2.121   3.000   4.000    4049
+
+
+#During COVID
+########################################
+#1 = Never (Jamais)
+#2 = A few times (Quelques fois)
+#3 = About once or twice a week (Une ou deux fois par semaine)
+#4 = Every day or almost every day (Chaque jour ou presque)
+
+#Real-time lessons by a private tutor on a video communication program
+
+summary(PISA_FR$ST351Q04JA)
+
+#Problems with finding a quiet place to study 
+
+summary(PISA_FR$ST352Q04JA)
+########################################
+
+
+#During the time when your school building was closed because of
+#COVID-19, how often did someone in your family do the following
+#things with you?
+#######################################
+#1 = Never (Jamais)
+#2 = A few times (Quelques fois)
+#3 = About once or twice a week (Environ une ou deux fois par semaine)
+#4 = Every day or almost every day (Chaque jour ou presque)
+
+
+#Help you with your school work
+
+summary(PISA_FR$ST353Q01JA)
+
+
+#Ask you what you were learning
+#Vous demander ce que vous appreniez
+
+summary(PISA_FR$ST353Q02JA)
+
+
+#Help you create a learning schedule
+#Vous aider à établir un emploi du temps pour vos apprentissages
+
+summary(PISA_FR$ST353Q03JA)
+
+
+#Help you access learning materials online
+#Vous aider à accéder aux supports pédagogiques en ligne
+
+summary(PISA_FR$ST353Q04JA)
+
+
+#Check whether you were completing your school assignments
+#Vérifier si vous réalisiez vos devoirs scolaires
+
+summary(PISA_FR$ST353Q05JA)
+
+
+#Explain new content to you
+#Vous expliquer de nouveaux contenus
+
+summary(PISA_FR$ST353Q06JA)
+
+
+#Help you find additional learning resources
+#Vous aider à trouver des ressources pédagogiques supplémentaires
+
+summary(PISA_FR$ST353Q07JA)
+
+
+#Teach you additional topics not part of your school assignments
+#Vous enseigner des sujets supplémentaires ne faisant pas partie de vos devoirs scolaires
+
+summary(PISA_FR$ST353Q08JA)
+
+
+#######################################
+
+
+
+#j'avais sélectionne d'autre questions mais que des NA dans les réponses...
 
 
