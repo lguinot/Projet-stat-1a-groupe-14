@@ -40,14 +40,6 @@ Variables supplémentaires :
 - **ST352**
 - **ST353**
 
-# 3. Objectif de l'étude
-
-Étudier les relations entre :
-
-- L'origine socio-économique des parents.
-- Le niveau culturel et scolaire des parents.
-- Les ressources disponibles à la maison.
-- Le soutien familial.
-- La réussite scolaire des élèves.
-
-L'objectif final est de vérifier si l'environnement familial influence les résultats scolaires et s'il peut expliquer certaines inégalités de réussite.
+# 3. Références bibliographiques :
+- **https://www.insee.fr/fr/statistiques/8612522?sommaire=8612596** : même travail que nous fait par l'INSEE sur les données de 2025, donc on peut copier tout
+- **https://www.documentation-administrative.gouv.fr/adm-01860005v1/file/FS_NA125-HeritagesParcoursScolaires.pdf** : des graphiques intéressants et originaux 
